@@ -148,6 +148,11 @@ module load python/3.2.1
 multiqc
 ```
 
+To convert sam to bam:
+```
+/lustre/projects/staton/software/samtools-1.3/samtools view -b -o LT3_S18.sorted.bam LT3_S18.sorted.sam
+```
+
 ## HTSeq
 Script to launch on newton:
 ```
